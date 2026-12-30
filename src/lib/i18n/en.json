@@ -1,0 +1,876 @@
+{
+	"brand": {
+		"name": "Printer Waras",
+		"tag": "Cranky printer? We nurse it back."
+	},
+	"meta": {
+		"title": "Printer Waras: inkjet, laser and dot matrix printer repair in Malang",
+		"description": "Printer repair in Klojen, Malang. Checked first, price quoted before we open it up. Head cleaning, waste ink reset, ink tank conversion, parts. Pickup available.",
+		"loginTitle": "Workshop panel sign in",
+		"loginDesc": "Sign in to the Printer Waras admin panel for owner and staff.",
+		"registerTitle": "New staff sign up",
+		"registerDesc": "Register a Printer Waras staff account (demo).",
+		"forgotTitle": "Forgot password",
+		"forgotDesc": "Reset your Printer Waras panel password.",
+		"dashTitle": "Workshop home"
+	},
+	"lang": {
+		"short": "EN",
+		"switch": "Switch language to Bahasa Indonesia",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode",
+		"system": "Follow system",
+		"light": "Light",
+		"dark": "Dark"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications",
+		"openMenu": "Open menu",
+		"sitenav": "Site menu",
+		"track": "Service list, scroll sideways",
+		"prev": "Previous",
+		"next": "Next",
+		"stage": "3D printer that changes with your order choices",
+		"map": "Simple map showing the workshop on Jl. Kawi, Malang",
+		"floorplan": "Workshop floor plan with status for each area",
+		"chart": "Chart"
+	},
+	"nav": {
+		"group": {
+			"main": "Workshop"
+		},
+		"dashboard": "Workshop home",
+		"unitMasuk": "Incoming units",
+		"resetInfus": "Reset and refill",
+		"kontrakKantor": "Office contracts",
+		"stok": "Ink and parts stock",
+		"website": "View website"
+	},
+	"navbar": {
+		"notifications": "Notifications",
+		"profile": "My profile",
+		"logout": "Sign out"
+	},
+	"action": {
+		"save": "Save",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete",
+		"viewAll": "View all",
+		"reset": "Clear"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this record?",
+		"deleteText": "Record {item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"created": "New record added.",
+		"updated": "Record updated.",
+		"deleted": "Record deleted."
+	},
+	"validation": {
+		"required": "Required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number, e.g. 0812-5550-0142.",
+		"minPassword": "At least {min} characters.",
+		"positive": "Enter a number greater than zero.",
+		"integer": "Enter a whole number, 0 or more.",
+		"agree": "Please tick the agreement first."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"name": "Name",
+		"phone": "Mobile number",
+		"notes": "Notes on the problem"
+	},
+	"table": {
+		"search": "Search…",
+		"empty": "No matching records yet.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions",
+		"all": "All"
+	},
+	"error": {
+		"title": "Something went wrong",
+		"notFound": "Page not found",
+		"description": "The page you are looking for does not exist or was moved.",
+		"home": "Back to the website"
+	},
+	"kind": {
+		"inkjet": "Inkjet",
+		"laser": "Laser",
+		"dotmatrix": "Dot matrix"
+	},
+	"complaint": {
+		"jam": "Paper jam",
+		"blink": "Blinking lights",
+		"belang": "Streaky prints",
+		"buntu": "Clogged head",
+		"tidakNarik": "Will not pick up paper",
+		"mati": "Completely dead",
+		"waste": "Waste ink full",
+		"bunyi": "Grinding noise"
+	},
+	"ustatus": {
+		"diterima": "Received",
+		"diagnosa": "Diagnosing",
+		"tungguPart": "Waiting for part",
+		"dikerjakan": "In progress",
+		"siap": "Ready",
+		"diambil": "Collected"
+	},
+	"svc": {
+		"cek": {
+			"name": "Check and diagnosis",
+			"inkjet": "Check and diagnosis",
+			"laser": "Check and diagnosis",
+			"dotmatrix": "Check and diagnosis"
+		},
+		"bersih": {
+			"name": "Cleaning",
+			"inkjet": "Clean the print head",
+			"laser": "Clean drum and rollers",
+			"dotmatrix": "Clean and oil the carriage"
+		},
+		"reset": {
+			"name": "Reset",
+			"inkjet": "Reset waste ink",
+			"laser": "Reset chip and counter",
+			"dotmatrix": "Reset memory"
+		},
+		"infus": {
+			"name": "Refill",
+			"inkjet": "Install ink tanks",
+			"laser": "Refill toner",
+			"dotmatrix": "Replace ribbon"
+		},
+		"part": {
+			"name": "Parts",
+			"inkjet": "Replace head or roller",
+			"laser": "Replace fuser or roller",
+			"dotmatrix": "Replace print head"
+		}
+	},
+	"dur": {
+		"cek": "about 30 minutes",
+		"bersih": "1 to 3 hours",
+		"reset": "1 to 2 hours",
+		"infus": "2 to 4 hours",
+		"part": "1 to 3 working days",
+		"batch": "One working day"
+	},
+	"warranty": {
+		"none": "No warranty (check only)",
+		"days": "{n}-day warranty"
+	},
+	"slot": {
+		"sore": "Today, afternoon",
+		"pagi": "Tomorrow morning",
+		"besokSore": "Tomorrow afternoon",
+		"sabtu": "Saturday morning"
+	},
+	"landing": {
+		"nav": {
+			"layanan": "Services",
+			"tarif": "Prices",
+			"bengkel": "Workshop",
+			"ulasan": "Reviews",
+			"faq": "Questions",
+			"lokasi": "Find us",
+			"order": "Book a repair",
+			"orderShort": "Book",
+			"staff": "Staff login"
+		},
+		"hero": {
+			"eyebrow": "Inkjet, laser and dot matrix printer repair · Jl. Kawi 14, Malang",
+			"title": "Printer repair in Malang. Jammed, streaky or stubborn, we nurse it back.",
+			"lead": "Drop it at our workshop in Klojen or we pick it up. Checked first, price quoted before we open it, and you can keep the old parts.",
+			"since": "Open since 2011 · five technician benches",
+			"prices": "See the full price list"
+		},
+		"tool": {
+			"title": "Build your order",
+			"type": "Printer type",
+			"what": "What we do",
+			"units": "Number of printers",
+			"how": "Drop-off",
+			"bring": "I bring it in",
+			"pickup": "Pick it up",
+			"pickupNote": "adds Rp 25.000, free from 3 units",
+			"minus": "Fewer printers",
+			"plus": "More printers",
+			"estimate": "Estimated labour cost",
+			"time": "Ready in",
+			"discount": "You save {pct}% for {n} units",
+			"pickupFee": "Pickup fee",
+			"order": "Order this",
+			"note": "The final price is quoted after the check, before anything is opened. Parts and ink outside the package are extra.",
+			"typeHint": {
+				"inkjet": "Liquid ink. White streaks, missing colours, clogged head.",
+				"laser": "Toner. Streaks, paper jams, ghosting.",
+				"dotmatrix": "Ribbon. Multi-part forms, receipts, grinding noise."
+			}
+		},
+		"svcs": {
+			"title": "Five jobs at the service bench",
+			"lead": "Scroll sideways. For each job we explain when you need it, what we do, and when you actually do not.",
+			"from": "from",
+			"items": [
+				{
+					"t": "Check and diagnosis",
+					"when": "Odd prints, cause unknown.",
+					"text": "We open it, print a test page and write our findings on the unit card. If you go ahead with the repair, the check is free.",
+					"price": "Rp 30.000",
+					"time": "about 30 min",
+					"alt": "Illustration of an inkjet printer with a test page"
+				},
+				{
+					"t": "Head cleaning",
+					"when": "White streaks in prints, one colour missing.",
+					"text": "We remove the head, soak it and flush it. We always try this before replacing anything, since most streaky printers recover at this stage.",
+					"price": "Rp 70.000",
+					"time": "1 to 3 hours",
+					"alt": "Illustration of a print head with nozzle lines"
+				},
+				{
+					"t": "Waste ink reset",
+					"when": "Lights blink in turn, the display says the ink pad is full.",
+					"text": "We clean or replace the ink absorber pad and reset the counter. The printer does not need to be thrown away.",
+					"price": "Rp 90.000",
+					"time": "1 to 2 hours",
+					"alt": "Illustration of a printer waste ink pad"
+				},
+				{
+					"t": "Ink tank conversion",
+					"when": "Cartridges run out fast and ink costs add up.",
+					"text": "Bottle tanks go beside the printer with neatly routed tubes. Four colours, 100 ml of ink, filled and tested until even.",
+					"price": "Rp 250.000",
+					"time": "2 to 4 hours",
+					"alt": "Illustration of four ink bottles: black, cyan, magenta and yellow"
+				},
+				{
+					"t": "Replace parts",
+					"when": "Paper pulled crooked, clicking noise, dead head.",
+					"text": "We show you the part before we swap it, and you keep the old one. Parts carry a 60-day warranty.",
+					"price": "Rp 150.000",
+					"time": "1 to 3 days",
+					"alt": "Inside of an open office copier showing the paper path and three toners"
+				},
+				{
+					"t": "Office and school contracts",
+					"when": "Many printers and nobody has time to look after them.",
+					"text": "We visit on a schedule, clean, refill toner and keep records. One invoice a month, extra visits whenever you ask.",
+					"price": "Rp 45.000",
+					"time": "per printer per month",
+					"alt": "Home office desk with a printer on the top shelf"
+				}
+			]
+		},
+		"tarif": {
+			"title": "Labour prices, written down up front",
+			"lead": "Labour price per unit. 5% off for 2 units, 10% for 3 to 5, 15% for 6 or more.",
+			"foot": "Parts and ink outside the package are quoted before they are fitted. No hidden fees.",
+			"tabs": {
+				"inkjet": "Inkjet",
+				"laser": "Laser",
+				"dotmatrix": "Dot matrix",
+				"tinta": "Ink and parts",
+				"kontrak": "Contracts"
+			},
+			"list": "Price categories",
+			"inkjet": [
+				{
+					"n": "Check and diagnosis",
+					"p": "Rp 30.000",
+					"note": "free if you proceed"
+				},
+				{
+					"n": "Head cleaning",
+					"p": "Rp 70.000",
+					"note": "no teardown"
+				},
+				{
+					"n": "Deep head clean (soak)",
+					"p": "Rp 120.000",
+					"note": "for dried-out heads"
+				},
+				{
+					"n": "Waste ink reset",
+					"p": "Rp 90.000",
+					"note": "pad cleaned"
+				},
+				{
+					"n": "Four-colour ink tanks",
+					"p": "Rp 250.000",
+					"note": "4 x 100 ml of ink included"
+				},
+				{
+					"n": "Replace head",
+					"p": "Rp 380.000",
+					"note": "part included"
+				},
+				{
+					"n": "Replace pickup roller",
+					"p": "Rp 150.000",
+					"note": "labour and part"
+				}
+			],
+			"laser": [
+				{
+					"n": "Check and diagnosis",
+					"p": "Rp 40.000",
+					"note": "free if you proceed"
+				},
+				{
+					"n": "Clean drum and rollers",
+					"p": "Rp 95.000",
+					"note": "for streaky prints"
+				},
+				{
+					"n": "Black toner refill",
+					"p": "Rp 65.000",
+					"note": "powder and chip"
+				},
+				{
+					"n": "Colour toner refill",
+					"p": "Rp 85.000",
+					"note": "per colour"
+				},
+				{
+					"n": "Chip and counter reset",
+					"p": "Rp 60.000",
+					"note": "toner is read again"
+				},
+				{
+					"n": "Replace fuser film",
+					"p": "Rp 220.000",
+					"note": "part included"
+				}
+			],
+			"dotmatrix": [
+				{
+					"n": "Check and diagnosis",
+					"p": "Rp 35.000",
+					"note": "free if you proceed"
+				},
+				{
+					"n": "Clean and oil carriage",
+					"p": "Rp 85.000",
+					"note": "for a rough sound"
+				},
+				{
+					"n": "Replace ribbon",
+					"p": "Rp 48.000",
+					"note": "ribbon included"
+				},
+				{
+					"n": "Reset memory",
+					"p": "Rp 55.000",
+					"note": "factory settings"
+				},
+				{
+					"n": "Replace 24-pin print head",
+					"p": "Rp 420.000",
+					"note": "part included"
+				}
+			],
+			"tinta": [
+				{
+					"n": "100 ml ink bottle",
+					"p": "Rp 45.000",
+					"note": "per colour"
+				},
+				{
+					"n": "1 litre ink bottle",
+					"p": "Rp 310.000",
+					"note": "per colour"
+				},
+				{
+					"n": "Waste ink pad",
+					"p": "Rp 25.000",
+					"note": "one set"
+				},
+				{
+					"n": "Four-colour ink tubing",
+					"p": "Rp 35.000",
+					"note": "one set"
+				},
+				{
+					"n": "Cartridge reset chip",
+					"p": "Rp 30.000",
+					"note": "each"
+				},
+				{
+					"n": "Small black cartridge",
+					"p": "Rp 140.000",
+					"note": "new"
+				}
+			],
+			"kontrak": [
+				{
+					"n": "Per printer per month",
+					"p": "Rp 45.000",
+					"note": "up to Rp 60.000, 1 visit"
+				},
+				{
+					"n": "Extra visit",
+					"p": "Rp 75.000",
+					"note": "outside the schedule"
+				},
+				{
+					"n": "On-site toner refill",
+					"p": "Rp 65.000",
+					"note": "laser rates apply"
+				},
+				{
+					"n": "Pickup and delivery",
+					"p": "Rp 0",
+					"note": "for 3 units or more"
+				},
+				{
+					"n": "Printer condition notes",
+					"p": "Rp 0",
+					"note": "every visit"
+				}
+			]
+		},
+		"populer": {
+			"title": "Orders we see most often",
+			"lead": "Pick the closest match, then adjust it in the order builder.",
+			"use": "Use this order",
+			"total": "labour",
+			"items": [
+				{
+					"who": "Public primary school, staff room",
+					"story": "Six inkjet printers and ink ran out every month. All converted in one morning."
+				},
+				{
+					"who": "Notary office",
+					"story": "Two lasers with jams and ghosting at the edges. We pick them up in the afternoon, they return next morning."
+				},
+				{
+					"who": "Corner shop, cashier desk",
+					"story": "One old dot matrix with faded receipts. New print head, quiet again."
+				},
+				{
+					"who": "Home study desk",
+					"story": "One inkjet with alternating blinking lights. Waste ink reset, picked up from home."
+				}
+			]
+		},
+		"galeri": {
+			"title": "A small workshop with tidy benches",
+			"lead": "Move your cursor across this section to see what is on our benches. On touch screens the photos drift by themselves.",
+			"cap1": "An office copier opened up so the paper path shows",
+			"cap2": "A work desk with a printer on the top shelf, the kind we see most",
+			"cap3": "An old press in the corner of the workshop, a reminder of where this all began",
+			"alt1": "Inside an open office copier",
+			"alt2": "Work desk with a printer on the top shelf",
+			"alt3": "Old printing press with metal rollers"
+		},
+		"ulasan": {
+			"title": "From people who went home with their printer",
+			"pick": "Choose a review",
+			"items": [
+				{
+					"name": "Ms. Ratna Wulandari",
+					"role": "Administration, SDN Sukun 2",
+					"job": "Ink tanks, 6 printers",
+					"q": "Six staff-room printers converted in a single day. The month after, not one of them asked for a new cartridge."
+				},
+				{
+					"name": "Mr. Hendra Gunawan",
+					"role": "Notary, Blimbing",
+					"job": "Roller replacement, laser",
+					"q": "Paper jammed on every third sheet. They replaced a Rp 75.000 roller instead of telling me to buy a new one. The old roller came back to me in a bag."
+				},
+				{
+					"name": "Mr. Dimas Saputra",
+					"role": "Freelance designer, Lowokwaru",
+					"job": "Head cleaning, inkjet",
+					"q": "My prints were streaky. One hour of cleaning while I waited at the stall next door. The price matched what the website said."
+				},
+				{
+					"name": "Ms. Siti Rahayu",
+					"role": "Corner shop, Sukun",
+					"job": "Print head, dot matrix",
+					"q": "My receipt printer is old, but Dewi said it was still worth saving. New head, clear receipts again and no more racket."
+				}
+			]
+		},
+		"faq": {
+			"title": "What people usually ask before coming",
+			"items": [
+				{
+					"q": "How long does a repair take?",
+					"a": "Cleaning, resets and ink tank conversions are usually done the same day. Parts take 1 to 3 working days if we need to order them. We message you on WhatsApp when it is ready."
+				},
+				{
+					"q": "Is the check really free?",
+					"a": "Free if you go ahead with the repair here. If not, the check is Rp 30.000 to Rp 40.000 depending on the printer type."
+				},
+				{
+					"q": "My printer is old, is it still worth repairing?",
+					"a": "We are honest about this. If the repair cost gets close to a comparable new printer, we tell you and you decide. Old dot matrix and laser machines are often well worth keeping."
+				},
+				{
+					"q": "How do I pay?",
+					"a": "After the job is done and you have seen the test print. Cash, bank transfer or QRIS. Contract customers are invoiced monthly."
+				},
+				{
+					"q": "Is there a warranty?",
+					"a": "Cleaning 14 days, resets and ink tanks 30 days, parts 60 days. If the same problem returns in that time we redo it without a labour charge."
+				},
+				{
+					"q": "Can you pick it up? How far?",
+					"a": "Yes, across Klojen, Lowokwaru, Blimbing, Sukun and Kedungkandang. Rp 25.000, free for 3 printers or more."
+				}
+			]
+		},
+		"lokasi": {
+			"title": "Come by our benches",
+			"address": "Jl. Kawi No. 14, Klojen, Malang 65119",
+			"landmark": "Next to the rice stall, look for the yellow sign with a printer drawn on it.",
+			"hours": "Opening hours",
+			"days": [
+				{
+					"d": "Monday to Friday",
+					"h": "08.00-17.30"
+				},
+				{
+					"d": "Saturday",
+					"h": "08.00-15.00"
+				},
+				{
+					"d": "Sunday and public holidays",
+					"h": "Closed"
+				}
+			],
+			"phone": "Phone",
+			"wa": "WhatsApp",
+			"area": "Pickup area",
+			"areaList": "Klojen, Lowokwaru, Blimbing, Sukun, Kedungkandang",
+			"book": "Book a repair",
+			"street1": "Jl. Kawi",
+			"street2": "Jl. Semeru",
+			"street3": "Jl. Bromo",
+			"pin": "Printer Waras",
+			"river": "River",
+			"walk": "6 minutes on foot from the square"
+		},
+		"footer": {
+			"about": "A family printer workshop in Klojen since 2011. Once a stencil shop, now five technician benches.",
+			"social": "Instagram @printer.waras (example)",
+			"credit": "Template by SumberDev",
+			"rights": "Printer Waras, Malang"
+		},
+		"order": {
+			"title": "Book a repair",
+			"lead": "A few details and we confirm over WhatsApp. This is a demo, nothing is sent.",
+			"summary": "Your order",
+			"when": "Drop-in or pickup time",
+			"submit": "Send order",
+			"done": "Order noted (demo). We will message you on WhatsApp to confirm.",
+			"units": "{n} printers",
+			"notesPh": "E.g. lights blinking since yesterday"
+		}
+	},
+	"auth": {
+		"back": "Back to the Printer Waras website",
+		"demoNote": "Demo panel: no data is sent to a server.",
+		"login": {
+			"hello": "Ready to open the workshop?",
+			"sub": "Sign in to see the units waiting on the benches.",
+			"submit": "Sign in",
+			"remember": "Remember me on this device",
+			"forgot": "Forgot password?",
+			"noAccount": "New staff?",
+			"register": "Sign up here",
+			"success": "Signed in. Have a good shift!"
+		},
+		"register": {
+			"hello": "One more bench for new staff.",
+			"sub": "The workshop owner will approve your account.",
+			"submit": "Create staff account",
+			"hint": "At least 8 characters.",
+			"agree": "I agree to log every unit honestly and completely.",
+			"have": "Already have an account?",
+			"login": "Sign in",
+			"success": "Account created, awaiting owner approval."
+		},
+		"forgot": {
+			"hello": "Password misplaced?",
+			"sub": "Enter your email and we will send a reset link.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Link sent",
+			"sentText": "If {email} is registered, a reset link is on its way."
+		}
+	},
+	"dash": {
+		"title": "Workshop home",
+		"strip": {
+			"inShop": "Units in shop",
+			"ready": "Ready to collect",
+			"late": "Overdue invoices",
+			"low": "Low stock"
+		},
+		"agenda": "Today",
+		"now": "Now",
+		"map": "Workshop map",
+		"mapHint": "Click an area to open its page",
+		"zones": {
+			"loket": "Front desk",
+			"meja": "Service benches",
+			"rak": "Parts rack",
+			"kantor": "Contracts",
+			"uji": "Test prints"
+		},
+		"zoneStat": {
+			"loket": "{n} waiting",
+			"meja": "{n} of 5 busy",
+			"rak": "{n} low",
+			"kantor": "{n} visits",
+			"uji": "{n} sheets"
+		},
+		"gauge": "Benches busy",
+		"gaugeOf": "of 5 benches",
+		"week": "Revenue, 7 days",
+		"weekUnit": "Rp thousand",
+		"layers": {
+			"jasa": "Labour",
+			"tinta": "Ink",
+			"part": "Parts",
+			"kontrak": "Contracts"
+		},
+		"methods": "Payment method",
+		"pay": {
+			"tunai": "Cash",
+			"qris": "QRIS",
+			"transfer": "Transfer"
+		},
+		"sources": "Where customers come from",
+		"src": {
+			"langganan": "Repeat customers",
+			"kantor": "Offices and schools",
+			"peta": "Online maps",
+			"teman": "Word of mouth",
+			"lewat": "Walk-ins"
+		},
+		"days": {
+			"0": "Mon",
+			"1": "Tue",
+			"2": "Wed",
+			"3": "Thu",
+			"4": "Fri",
+			"5": "Sat",
+			"6": "Sun"
+		},
+		"ag": {
+			"open": "Workshop opens",
+			"pickupNotaris": "Pick up 2 lasers at the notary",
+			"diagSekolah": "Diagnose 3 school inkjets",
+			"infus6": "Ink tanks on 6 printers, SDN Sukun 2",
+			"janjiKlinik": "Clinic collects a dot matrix",
+			"partDatang": "Print head arrives from supplier",
+			"ambilToko": "Bookshop collects a printer",
+			"kunjunganHotel": "Routine hotel visit",
+			"tutup": "Close and tally the till"
+		},
+		"agStatus": {
+			"done": "Done",
+			"now": "In progress",
+			"next": "Upcoming"
+		}
+	},
+	"um": {
+		"title": "Incoming units",
+		"add": "Receive a unit",
+		"edit": "Edit unit",
+		"search": "Search number, name, model…",
+		"filterStatus": "Filter by status",
+		"filterKind": "Filter by type",
+		"allStatus": "All statuses",
+		"col": {
+			"id": "Unit no.",
+			"customer": "Customer",
+			"model": "Printer",
+			"complaint": "Problem",
+			"status": "Status",
+			"desk": "Bench",
+			"estimate": "Estimate",
+			"received": "Received"
+		},
+		"f": {
+			"customer": "Customer name",
+			"phone": "Mobile number",
+			"kind": "Printer type",
+			"complaint": "Problem",
+			"accessories": "Accessories",
+			"estimate": "Estimated cost (Rp)",
+			"status": "Status",
+			"desk": "Bench"
+		},
+		"accHint": "Power cable, USB cable, tray, cartridge",
+		"strip": {
+			"status": "Unit status",
+			"busy": "Busy hours (units in)",
+			"complaints": "Top problems",
+			"old": "Staying over 5 days"
+		},
+		"age": "{n} days",
+		"today": "Today"
+	},
+	"ri": {
+		"title": "Reset and refill",
+		"add": "Log a job",
+		"edit": "Edit job",
+		"search": "Search number, unit, technician…",
+		"filterType": "Filter by job type",
+		"allTypes": "All jobs",
+		"col": {
+			"id": "Job no.",
+			"type": "Job",
+			"unit": "Unit",
+			"tech": "Technician",
+			"ink": "Ink used (ml)",
+			"price": "Cost",
+			"status": "Status"
+		},
+		"types": {
+			"resetWaste": "Waste ink reset",
+			"infus": "Ink tanks",
+			"gantiHead": "Replace head",
+			"bersihHead": "Head cleaning"
+		},
+		"jstatus": {
+			"antre": "Queued",
+			"dikerjakan": "In progress",
+			"selesai": "Done"
+		},
+		"f": {
+			"type": "Job type",
+			"unit": "Unit number",
+			"tech": "Technician",
+			"price": "Cost (Rp)",
+			"status": "Status"
+		},
+		"strip": {
+			"byType": "Jobs by type",
+			"ink": "Ink used (ml)",
+			"pad": "Average waste ink per unit",
+			"padVal": "68% full",
+			"done": "Done this week"
+		},
+		"colors": {
+			"K": "Black",
+			"C": "Cyan",
+			"M": "Magenta",
+			"Y": "Yellow"
+		}
+	},
+	"kk": {
+		"title": "Office contracts",
+		"add": "Add contract",
+		"edit": "Edit contract",
+		"search": "Search name, contact…",
+		"filterStatus": "Filter by billing",
+		"allStatus": "All invoices",
+		"col": {
+			"name": "Customer",
+			"type": "Type",
+			"printers": "Printers",
+			"visits": "Visits",
+			"next": "Next visit",
+			"monthly": "Monthly fee",
+			"status": "Invoice"
+		},
+		"org": {
+			"kantor": "Office",
+			"sekolah": "School",
+			"klinik": "Clinic",
+			"toko": "Shop"
+		},
+		"bill": {
+			"lunas": "Paid",
+			"tertagih": "Invoiced",
+			"terlambat": "Overdue"
+		},
+		"f": {
+			"name": "Customer name",
+			"type": "Type",
+			"contact": "Contact name",
+			"phone": "Mobile number",
+			"printers": "Number of printers",
+			"visits": "Visits per month",
+			"monthly": "Monthly fee (Rp)",
+			"status": "Invoice status"
+		},
+		"strip": {
+			"mrr": "Total monthly billing",
+			"status": "Invoice status",
+			"week": "Visits, next 4 weeks",
+			"toner": "Toner due"
+		},
+		"visitsN": "{n} per month",
+		"weekN": "Week {n}"
+	},
+	"st": {
+		"title": "Ink and parts stock",
+		"add": "Add item",
+		"edit": "Edit item",
+		"search": "Search item name…",
+		"filterCat": "Filter by category",
+		"allCats": "All categories",
+		"col": {
+			"name": "Item",
+			"cat": "Category",
+			"stock": "Stock",
+			"min": "Minimum",
+			"price": "Price",
+			"state": "Condition"
+		},
+		"cat": {
+			"tinta": "Ink bottles",
+			"toner": "Toner refills",
+			"part": "Parts",
+			"cartridge": "Cartridges"
+		},
+		"state": {
+			"ok": "OK",
+			"low": "Low",
+			"out": "Out"
+		},
+		"f": {
+			"name": "Item name",
+			"cat": "Category",
+			"stock": "Stock",
+			"min": "Minimum stock",
+			"price": "Price (Rp)"
+		},
+		"strip": {
+			"inkLevel": "Ink stock by colour",
+			"value": "Stock value by category",
+			"low": "Needs ordering",
+			"lowCount": "{n} items below minimum"
+		}
+	}
+}

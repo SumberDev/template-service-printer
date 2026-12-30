@@ -1,0 +1,307 @@
+/*
+ * Token desain Printer Waras. SATU-SATUNYA tempat mengganti warna & font template.
+ * Kanal tinta: K (sogan), C (teal), M (bata), Y (kunyit). Tidak ada biru/ungu.
+ */
+@import 'tailwindcss';
+
+/* Font: hanya woff2 subset latin + latin-ext (variable). */
+@font-face {
+	font-family: 'Literata Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 200 900;
+	src: url('../node_modules/@fontsource-variable/literata/files/literata-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Literata Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 200 900;
+	src: url('../node_modules/@fontsource-variable/literata/files/literata-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+	font-family: 'Albert Sans Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('../node_modules/@fontsource-variable/albert-sans/files/albert-sans-latin-ext-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+	font-family: 'Albert Sans Variable';
+	font-style: normal;
+	font-display: swap;
+	font-weight: 100 900;
+	src: url('../node_modules/@fontsource-variable/albert-sans/files/albert-sans-latin-wght-normal.woff2') format('woff2-variations');
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@custom-variant dark (&:where(.dark, .dark *));
+/* Aktif saat sidebar desktop diciutkan (atribut dipasang di <html> oleh theme-init.js & store ui). Pakai bersama lg: */
+@custom-variant sidebar-collapsed (&:where([data-sidebar='collapsed'] *));
+
+@theme {
+	--font-sans: 'Albert Sans Variable', ui-sans-serif, system-ui, sans-serif;
+	--font-display: 'Literata Variable', Georgia, 'Times New Roman', serif;
+
+	/* Primer: kunyit */
+	--color-primary-50: oklch(0.985 0.03 90);
+	--color-primary-100: oklch(0.965 0.07 90);
+	--color-primary-200: oklch(0.93 0.12 88);
+	--color-primary-300: oklch(0.87 0.15 85);
+	--color-primary-400: oklch(0.81 0.16 83);
+	--color-primary-500: oklch(0.76 0.155 82);
+	--color-primary-600: oklch(0.66 0.14 76);
+	--color-primary-700: oklch(0.55 0.12 70);
+	--color-primary-800: oklch(0.45 0.1 62);
+	--color-primary-900: oklch(0.37 0.08 55);
+	--color-primary-950: oklch(0.26 0.055 50);
+
+	/* Aksen: sogan */
+	--color-accent-50: oklch(0.975 0.012 60);
+	--color-accent-100: oklch(0.94 0.025 55);
+	--color-accent-200: oklch(0.88 0.045 52);
+	--color-accent-300: oklch(0.79 0.07 48);
+	--color-accent-400: oklch(0.66 0.09 44);
+	--color-accent-500: oklch(0.55 0.1 42);
+	--color-accent-600: oklch(0.49 0.1 40);
+	--color-accent-700: oklch(0.45 0.1 40);
+	--color-accent-800: oklch(0.37 0.085 40);
+	--color-accent-900: oklch(0.3 0.065 42);
+	--color-accent-950: oklch(0.22 0.045 45);
+
+	--radius-card: 2px;
+	--shadow-card: 3px 3px 0 var(--shadow-ink);
+	--shadow-hard: 5px 5px 0 var(--shadow-ink);
+}
+
+/* Warna semantik: berubah otomatis di mode gelap. */
+:root {
+	--page: oklch(0.972 0.016 88);
+	--surface: oklch(0.994 0.007 90);
+	--surface-2: oklch(0.945 0.024 86);
+	--line: oklch(0.76 0.04 72);
+	--fg: oklch(0.24 0.045 48);
+	--muted: oklch(0.47 0.04 55);
+	--primary: var(--color-primary-500);
+	--primary-fg: oklch(0.24 0.05 48);
+	--primary-soft: var(--color-primary-100);
+	--primary-soft-fg: oklch(0.34 0.07 55);
+	--accent: var(--color-accent-700);
+	--accent-fg: oklch(0.985 0.01 90);
+	--ring: var(--color-accent-600);
+	--shadow-ink: oklch(0.24 0.045 48);
+
+	/* Bidang kanal tinta untuk landing */
+	--wall: oklch(0.8 0.16 84);
+	--on-wall: oklch(0.22 0.05 48);
+	--floor: oklch(0.3 0.06 45);
+	--panel: oklch(0.995 0.008 90);
+	--on-panel: oklch(0.24 0.045 48);
+	--blk-k: oklch(0.27 0.05 45);
+	--blk-m: oklch(0.48 0.15 28);
+	--blk-c: oklch(0.37 0.07 180);
+	--on-blk: oklch(0.975 0.015 88);
+	--on-blk-muted: oklch(0.86 0.03 80);
+	--ink-k: oklch(0.27 0.05 45);
+	--ink-c: oklch(0.55 0.1 180);
+	--ink-m: oklch(0.55 0.17 22);
+	--ink-y: oklch(0.8 0.16 84);
+	--ok: oklch(0.5 0.12 150);
+	--warn: oklch(0.55 0.13 70);
+	--bad: oklch(0.5 0.17 25);
+	--side: oklch(0.8 0.16 84);
+	--on-side: oklch(0.22 0.05 48);
+}
+
+.dark {
+	--page: oklch(0.19 0.014 60);
+	--surface: oklch(0.235 0.018 60);
+	--surface-2: oklch(0.275 0.02 60);
+	--line: oklch(0.42 0.03 65);
+	--fg: oklch(0.95 0.02 88);
+	--muted: oklch(0.74 0.03 80);
+	--primary: var(--color-primary-400);
+	--primary-fg: oklch(0.22 0.05 48);
+	--primary-soft: oklch(0.34 0.06 75);
+	--primary-soft-fg: oklch(0.92 0.08 88);
+	--accent: oklch(0.82 0.11 75);
+	--accent-fg: oklch(0.22 0.05 48);
+	--ring: oklch(0.82 0.11 75);
+	--shadow-ink: oklch(0.08 0.01 50);
+
+	--wall: oklch(0.31 0.05 85);
+	--on-wall: oklch(0.96 0.02 90);
+	--floor: oklch(0.14 0.015 50);
+	--panel: oklch(0.22 0.02 58);
+	--on-panel: oklch(0.95 0.02 88);
+	--blk-k: oklch(0.13 0.012 50);
+	--blk-m: oklch(0.33 0.1 28);
+	--blk-c: oklch(0.29 0.05 180);
+	--on-blk: oklch(0.95 0.02 88);
+	--on-blk-muted: oklch(0.8 0.03 80);
+	--ink-k: oklch(0.8 0.03 75);
+	--ink-c: oklch(0.72 0.1 180);
+	--ink-m: oklch(0.68 0.16 25);
+	--ink-y: oklch(0.8 0.15 85);
+	--ok: oklch(0.78 0.14 150);
+	--warn: oklch(0.8 0.14 78);
+	--bad: oklch(0.75 0.15 25);
+	--side: oklch(0.15 0.015 55);
+	--on-side: oklch(0.94 0.02 88);
+}
+
+@theme inline {
+	--color-page: var(--page);
+	--color-surface: var(--surface);
+	--color-surface-2: var(--surface-2);
+	--color-line: var(--line);
+	--color-fg: var(--fg);
+	--color-muted: var(--muted);
+	--color-primary: var(--primary);
+	--color-primary-fg: var(--primary-fg);
+	--color-primary-soft: var(--primary-soft);
+	--color-primary-soft-fg: var(--primary-soft-fg);
+	--color-accent: var(--accent);
+	--color-accent-fg: var(--accent-fg);
+	--color-ring: var(--ring);
+	--color-wall: var(--wall);
+	--color-on-wall: var(--on-wall);
+	--color-floor: var(--floor);
+	--color-panel: var(--panel);
+	--color-on-panel: var(--on-panel);
+	--color-blk-k: var(--blk-k);
+	--color-blk-m: var(--blk-m);
+	--color-blk-c: var(--blk-c);
+	--color-on-blk: var(--on-blk);
+	--color-on-blk-muted: var(--on-blk-muted);
+	--color-ink-k: var(--ink-k);
+	--color-ink-c: var(--ink-c);
+	--color-ink-m: var(--ink-m);
+	--color-ink-y: var(--ink-y);
+	--color-ok: var(--ok);
+	--color-warn: var(--warn);
+	--color-bad: var(--bad);
+	--color-side: var(--side);
+	--color-on-side: var(--on-side);
+}
+
+@layer base {
+	html {
+		-webkit-text-size-adjust: 100%;
+		text-rendering: optimizeLegibility;
+		scroll-padding-top: 5rem;
+	}
+	body {
+		@apply bg-page font-sans text-fg antialiased;
+		font-size: 1rem;
+		line-height: 1.6;
+	}
+	h1,
+	h2,
+	h3 {
+		font-family: var(--font-display);
+		font-weight: 600;
+		letter-spacing: -0.012em;
+		line-height: 1.14;
+	}
+	:focus-visible {
+		outline: 3px solid var(--ring);
+		outline-offset: 2px;
+	}
+	::selection {
+		background: var(--color-primary-300);
+		color: var(--color-accent-950);
+	}
+	[hidden] {
+		display: none !important;
+	}
+}
+
+/* Motif: batang warna K C M Y (4 segmen). */
+.colorbar {
+	height: 6px;
+	background: linear-gradient(
+		90deg,
+		var(--ink-k) 0 25%,
+		var(--ink-c) 25% 50%,
+		var(--ink-m) 50% 75%,
+		var(--ink-y) 75% 100%
+	);
+}
+/* Motif: tanda potong di empat sudut (di dalam tepi). Warna lewat --tick. */
+.crop {
+	--tick: currentColor;
+	--c: 9px;
+	--o: 7px;
+	background-image:
+		linear-gradient(var(--tick), var(--tick)), linear-gradient(var(--tick), var(--tick)),
+		linear-gradient(var(--tick), var(--tick)), linear-gradient(var(--tick), var(--tick)),
+		linear-gradient(var(--tick), var(--tick)), linear-gradient(var(--tick), var(--tick)),
+		linear-gradient(var(--tick), var(--tick)), linear-gradient(var(--tick), var(--tick));
+	background-repeat: no-repeat;
+	background-size:
+		var(--c) 1px, 1px var(--c), var(--c) 1px, 1px var(--c),
+		var(--c) 1px, 1px var(--c), var(--c) 1px, 1px var(--c);
+	background-position:
+		var(--o) var(--o), var(--o) var(--o),
+		calc(100% - var(--o)) var(--o), calc(100% - var(--o)) var(--o),
+		var(--o) calc(100% - var(--o)), var(--o) calc(100% - var(--o)),
+		calc(100% - var(--o)) calc(100% - var(--o)), calc(100% - var(--o)) calc(100% - var(--o));
+}
+/* Motif: tangga uji nozzle (garis putus naik). */
+.nozzle {
+	height: 14px;
+	background: repeating-linear-gradient(90deg, currentColor 0 2px, transparent 2px 5px);
+	-webkit-mask-image: linear-gradient(90deg, #000 0 20%, transparent 20% 22%, #000 22% 55%, transparent 55% 58%, #000 58% 100%);
+	mask-image: linear-gradient(90deg, #000 0 20%, transparent 20% 22%, #000 22% 55%, transparent 55% 58%, #000 58% 100%);
+}
+.hard {
+	box-shadow: var(--shadow-hard);
+}
+.tnum {
+	font-variant-numeric: tabular-nums;
+}
+.photo {
+	filter: none;
+}
+.dark .photo {
+	filter: brightness(0.78) saturate(0.92);
+}
+
+/* Disembunyikan sebentar saat bahasa tersimpan ≠ bahasa prerender. Ada pengaman: tetap tampil setelah 1,2 dtk. */
+html[data-i18n-pending] body {
+	visibility: hidden;
+	animation: sd-reveal 0s linear 1.2s forwards;
+}
+@keyframes sd-reveal {
+	to {
+		visibility: visible;
+	}
+}
+@keyframes sd-fade {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+.fade-in {
+	animation: sd-fade 380ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		animation-duration: 0.01ms !important;
+		animation-iteration-count: 1 !important;
+		transition-duration: 0.01ms !important;
+		scroll-behavior: auto !important;
+	}
+}

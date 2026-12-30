@@ -1,0 +1,876 @@
+{
+	"brand": {
+		"name": "Printer Waras",
+		"tag": "Printer rewel, kami waraskan."
+	},
+	"meta": {
+		"title": "Printer Waras: service printer inkjet, laser, dan dot matrix di Malang",
+		"description": "Service printer di Klojen, Malang. Dicek dulu, harga disebut sebelum dibongkar. Bersihkan head, reset waste ink, pasang infus, ganti part. Bisa dijemput.",
+		"loginTitle": "Masuk panel bengkel",
+		"loginDesc": "Masuk panel admin Printer Waras untuk pemilik dan staf bengkel.",
+		"registerTitle": "Daftar staf baru",
+		"registerDesc": "Daftarkan akun staf Printer Waras (demo).",
+		"forgotTitle": "Lupa kata sandi",
+		"forgotDesc": "Atur ulang kata sandi panel Printer Waras.",
+		"dashTitle": "Beranda bengkel"
+	},
+	"lang": {
+		"short": "ID",
+		"switch": "Ganti bahasa ke English",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang",
+		"system": "Ikuti sistem",
+		"light": "Terang",
+		"dark": "Gelap"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi",
+		"openMenu": "Buka menu",
+		"sitenav": "Menu situs",
+		"track": "Daftar layanan, geser ke samping",
+		"prev": "Sebelumnya",
+		"next": "Berikutnya",
+		"stage": "Printer tiga dimensi yang berubah mengikuti pilihan pesanan",
+		"map": "Peta sederhana letak bengkel di Jl. Kawi, Malang",
+		"floorplan": "Denah bengkel dengan status tiap area",
+		"chart": "Grafik"
+	},
+	"nav": {
+		"group": {
+			"main": "Bengkel"
+		},
+		"dashboard": "Beranda bengkel",
+		"unitMasuk": "Unit masuk",
+		"resetInfus": "Reset dan infus",
+		"kontrakKantor": "Kontrak kantor",
+		"stok": "Stok tinta dan part",
+		"website": "Lihat situs"
+	},
+	"navbar": {
+		"notifications": "Notifikasi",
+		"profile": "Profil saya",
+		"logout": "Keluar"
+	},
+	"action": {
+		"save": "Simpan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus",
+		"viewAll": "Lihat semua",
+		"reset": "Atur ulang"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak bisa dibatalkan."
+	},
+	"toast": {
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid, mis. 0812-5550-0142.",
+		"minPassword": "Minimal {min} karakter.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"integer": "Masukkan bilangan bulat 0 atau lebih.",
+		"agree": "Centang persetujuan dulu."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"name": "Nama",
+		"phone": "Nomor HP",
+		"notes": "Catatan keluhan"
+	},
+	"table": {
+		"search": "Cari…",
+		"empty": "Belum ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi",
+		"all": "Semua"
+	},
+	"error": {
+		"title": "Terjadi kesalahan",
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang Anda cari tidak ada atau sudah dipindah.",
+		"home": "Kembali ke situs"
+	},
+	"kind": {
+		"inkjet": "Inkjet",
+		"laser": "Laser",
+		"dotmatrix": "Dot matrix"
+	},
+	"complaint": {
+		"jam": "Kertas nyangkut",
+		"blink": "Lampu berkedip",
+		"belang": "Hasil bergaris",
+		"buntu": "Head buntu",
+		"tidakNarik": "Tidak menarik kertas",
+		"mati": "Mati total",
+		"waste": "Waste ink penuh",
+		"bunyi": "Berbunyi kasar"
+	},
+	"ustatus": {
+		"diterima": "Diterima",
+		"diagnosa": "Diagnosa",
+		"tungguPart": "Tunggu part",
+		"dikerjakan": "Dikerjakan",
+		"siap": "Siap diambil",
+		"diambil": "Sudah diambil"
+	},
+	"svc": {
+		"cek": {
+			"name": "Cek dan diagnosa",
+			"inkjet": "Cek dan diagnosa",
+			"laser": "Cek dan diagnosa",
+			"dotmatrix": "Cek dan diagnosa"
+		},
+		"bersih": {
+			"name": "Pembersihan",
+			"inkjet": "Bersihkan head",
+			"laser": "Bersihkan drum dan roller",
+			"dotmatrix": "Bersihkan carriage dan oli"
+		},
+		"reset": {
+			"name": "Reset",
+			"inkjet": "Reset waste ink",
+			"laser": "Reset chip dan counter",
+			"dotmatrix": "Reset memori"
+		},
+		"infus": {
+			"name": "Isi ulang",
+			"inkjet": "Pasang infus tinta",
+			"laser": "Isi ulang toner",
+			"dotmatrix": "Ganti pita"
+		},
+		"part": {
+			"name": "Ganti part",
+			"inkjet": "Ganti head atau roller",
+			"laser": "Ganti fuser atau roller",
+			"dotmatrix": "Ganti head cetak"
+		}
+	},
+	"dur": {
+		"cek": "±30 menit",
+		"bersih": "1 sampai 3 jam",
+		"reset": "1 sampai 2 jam",
+		"infus": "2 sampai 4 jam",
+		"part": "1 sampai 3 hari kerja",
+		"batch": "Satu hari kerja"
+	},
+	"warranty": {
+		"none": "Tanpa garansi (hanya cek)",
+		"days": "Garansi {n} hari"
+	},
+	"slot": {
+		"sore": "Hari ini, sore",
+		"pagi": "Besok pagi",
+		"besokSore": "Besok sore",
+		"sabtu": "Sabtu pagi"
+	},
+	"landing": {
+		"nav": {
+			"layanan": "Layanan",
+			"tarif": "Tarif",
+			"bengkel": "Bengkel",
+			"ulasan": "Ulasan",
+			"faq": "Tanya jawab",
+			"lokasi": "Lokasi",
+			"order": "Pesan service",
+			"orderShort": "Pesan",
+			"staff": "Masuk staf"
+		},
+		"hero": {
+			"eyebrow": "Service printer inkjet, laser, dan dot matrix · Jl. Kawi 14, Malang",
+			"title": "Service printer di Malang. Yang macet, belang, dan ngadat kami waraskan.",
+			"lead": "Bawa ke bengkel kami di Klojen atau kami jemput. Dicek dulu, harga disebut sebelum dibongkar, dan part lama boleh Anda bawa pulang.",
+			"since": "Buka sejak 2011 · lima meja teknisi",
+			"prices": "Lihat tarif lengkap"
+		},
+		"tool": {
+			"title": "Rakit pesananmu",
+			"type": "Jenis printer",
+			"what": "Yang dikerjakan",
+			"units": "Jumlah printer",
+			"how": "Cara servis",
+			"bring": "Saya bawa sendiri",
+			"pickup": "Tolong dijemput",
+			"pickupNote": "tambah Rp 25.000, gratis untuk 3 unit ke atas",
+			"minus": "Kurangi jumlah printer",
+			"plus": "Tambah jumlah printer",
+			"estimate": "Perkiraan biaya jasa",
+			"time": "Selesai dalam",
+			"discount": "Hemat {pct}% karena {n} unit",
+			"pickupFee": "Biaya jemput",
+			"order": "Pesan ini",
+			"note": "Harga akhir disebut setelah dicek, sebelum apa pun dibongkar. Part dan tinta di luar paket dihitung terpisah.",
+			"typeHint": {
+				"inkjet": "Tinta cair. Garis putih, warna hilang, head buntu.",
+				"laser": "Toner. Hasil bergaris, kertas nyangkut, bayangan.",
+				"dotmatrix": "Pita. Faktur rangkap, struk kasir, bunyi kasar."
+			}
+		},
+		"svcs": {
+			"title": "Lima pekerjaan di meja servis",
+			"lead": "Geser ke samping. Tiap pekerjaan kami jelaskan kapan perlu, apa yang kami lakukan, dan kapan sebenarnya tidak perlu.",
+			"from": "mulai",
+			"items": [
+				{
+					"t": "Cek dan diagnosa",
+					"when": "Hasil cetak aneh, penyebab belum jelas.",
+					"text": "Kami buka, uji cetak, lalu tulis temuan di kartu unit. Kalau Anda lanjut service di sini, biaya cek tidak ditagih.",
+					"price": "Rp 30.000",
+					"time": "±30 menit",
+					"alt": "Ilustrasi printer inkjet dengan lembar uji cetak"
+				},
+				{
+					"t": "Bersihkan head",
+					"when": "Garis putih di hasil cetak, satu warna hilang.",
+					"text": "Head dilepas, direndam, lalu disedot. Sebelum mengganti apa pun kami coba ini dulu, karena sebagian besar printer belang kembali normal di tahap ini.",
+					"price": "Rp 70.000",
+					"time": "1 sampai 3 jam",
+					"alt": "Ilustrasi head cetak dengan garis nozzle"
+				},
+				{
+					"t": "Reset waste ink",
+					"when": "Lampu berkedip bergantian, layar bilang penampung tinta penuh.",
+					"text": "Bantalan penampung tinta dibersihkan atau diganti, lalu penghitungnya kami atur ulang. Printer tidak perlu dibuang.",
+					"price": "Rp 90.000",
+					"time": "1 sampai 2 jam",
+					"alt": "Ilustrasi bantalan penampung tinta printer"
+				},
+				{
+					"t": "Pasang infus",
+					"when": "Cartridge cepat habis, biaya tinta bikin pusing.",
+					"text": "Tangki botol dipasang di samping printer dengan selang yang dirapikan. Empat warna, tinta 100 ml, sudah kami isi dan uji sampai rata.",
+					"price": "Rp 250.000",
+					"time": "2 sampai 4 jam",
+					"alt": "Ilustrasi empat botol tinta hitam, cyan, magenta, dan kuning"
+				},
+				{
+					"t": "Ganti part",
+					"when": "Kertas ditarik miring, bunyi kretek, head mati.",
+					"text": "Part yang diganti kami tunjukkan lebih dulu, yang lama Anda bawa pulang. Garansi part 60 hari.",
+					"price": "Rp 150.000",
+					"time": "1 sampai 3 hari",
+					"alt": "Bagian dalam mesin cetak kantor yang terbuka, tampak jalur kertas dan tiga toner"
+				},
+				{
+					"t": "Langganan kantor dan sekolah",
+					"when": "Banyak printer, tidak ada yang sempat mengurus.",
+					"text": "Kami datang berkala, membersihkan, mengisi ulang toner, dan mencatat. Satu tagihan per bulan, kunjungan tambahan bisa diminta kapan saja.",
+					"price": "Rp 45.000",
+					"time": "per printer per bulan",
+					"alt": "Meja kerja kantor rumahan dengan printer di rak atas"
+				}
+			]
+		},
+		"tarif": {
+			"title": "Tarif jasa, tertulis dari awal",
+			"lead": "Harga jasa per unit. Diskon 5% untuk 2 unit, 10% untuk 3 sampai 5, 15% untuk 6 ke atas.",
+			"foot": "Part dan tinta di luar paket disebut dulu sebelum dipasang. Tidak ada biaya tersembunyi.",
+			"tabs": {
+				"inkjet": "Inkjet",
+				"laser": "Laser",
+				"dotmatrix": "Dot matrix",
+				"tinta": "Tinta dan part",
+				"kontrak": "Kontrak"
+			},
+			"list": "Kategori tarif",
+			"inkjet": [
+				{
+					"n": "Cek dan diagnosa",
+					"p": "Rp 30.000",
+					"note": "gratis bila lanjut service"
+				},
+				{
+					"n": "Bersihkan head",
+					"p": "Rp 70.000",
+					"note": "tanpa bongkar mesin"
+				},
+				{
+					"n": "Bersihkan head dalam (rendam)",
+					"p": "Rp 120.000",
+					"note": "untuk head yang sudah kering"
+				},
+				{
+					"n": "Reset waste ink",
+					"p": "Rp 90.000",
+					"note": "bantalan dibersihkan"
+				},
+				{
+					"n": "Pasang infus 4 warna",
+					"p": "Rp 250.000",
+					"note": "tinta 4 x 100 ml termasuk"
+				},
+				{
+					"n": "Ganti head",
+					"p": "Rp 380.000",
+					"note": "part termasuk"
+				},
+				{
+					"n": "Ganti roller penarik kertas",
+					"p": "Rp 150.000",
+					"note": "jasa dan part"
+				}
+			],
+			"laser": [
+				{
+					"n": "Cek dan diagnosa",
+					"p": "Rp 40.000",
+					"note": "gratis bila lanjut service"
+				},
+				{
+					"n": "Bersihkan drum dan roller",
+					"p": "Rp 95.000",
+					"note": "untuk hasil cetak bergaris"
+				},
+				{
+					"n": "Isi ulang toner hitam",
+					"p": "Rp 65.000",
+					"note": "serbuk dan chip"
+				},
+				{
+					"n": "Isi ulang toner warna",
+					"p": "Rp 85.000",
+					"note": "per warna"
+				},
+				{
+					"n": "Reset chip dan counter",
+					"p": "Rp 60.000",
+					"note": "toner tetap terbaca"
+				},
+				{
+					"n": "Ganti fuser film",
+					"p": "Rp 220.000",
+					"note": "part termasuk"
+				}
+			],
+			"dotmatrix": [
+				{
+					"n": "Cek dan diagnosa",
+					"p": "Rp 35.000",
+					"note": "gratis bila lanjut service"
+				},
+				{
+					"n": "Bersihkan carriage dan oli",
+					"p": "Rp 85.000",
+					"note": "untuk bunyi kasar"
+				},
+				{
+					"n": "Ganti pita",
+					"p": "Rp 48.000",
+					"note": "pita termasuk"
+				},
+				{
+					"n": "Reset memori",
+					"p": "Rp 55.000",
+					"note": "setelan pabrik"
+				},
+				{
+					"n": "Ganti head cetak 24 pin",
+					"p": "Rp 420.000",
+					"note": "part termasuk"
+				}
+			],
+			"tinta": [
+				{
+					"n": "Tinta botol 100 ml",
+					"p": "Rp 45.000",
+					"note": "per warna"
+				},
+				{
+					"n": "Tinta botol 1 liter",
+					"p": "Rp 310.000",
+					"note": "per warna"
+				},
+				{
+					"n": "Bantalan waste ink",
+					"p": "Rp 25.000",
+					"note": "satu set"
+				},
+				{
+					"n": "Selang infus 4 warna",
+					"p": "Rp 35.000",
+					"note": "satu set"
+				},
+				{
+					"n": "Chip reset cartridge",
+					"p": "Rp 30.000",
+					"note": "per buah"
+				},
+				{
+					"n": "Cartridge hitam seri kecil",
+					"p": "Rp 140.000",
+					"note": "baru"
+				}
+			],
+			"kontrak": [
+				{
+					"n": "Per printer per bulan",
+					"p": "Rp 45.000",
+					"note": "sampai Rp 60.000, 1 kunjungan"
+				},
+				{
+					"n": "Kunjungan tambahan",
+					"p": "Rp 75.000",
+					"note": "di luar jadwal"
+				},
+				{
+					"n": "Isi ulang toner di tempat",
+					"p": "Rp 65.000",
+					"note": "sesuai tarif laser"
+				},
+				{
+					"n": "Jemput dan antar",
+					"p": "Rp 0",
+					"note": "untuk 3 unit ke atas"
+				},
+				{
+					"n": "Laporan kondisi printer",
+					"p": "Rp 0",
+					"note": "tiap kunjungan"
+				}
+			]
+		},
+		"populer": {
+			"title": "Pesanan yang paling sering datang",
+			"lead": "Pilih yang paling mirip, lalu ubah di alat pesanan sesuka Anda.",
+			"use": "Pakai pesanan ini",
+			"total": "jasa",
+			"items": [
+				{
+					"who": "SD negeri, ruang guru",
+					"story": "Enam printer inkjet, tintanya habis tiap bulan. Semua diinfus dalam satu pagi."
+				},
+				{
+					"who": "Kantor notaris",
+					"story": "Dua laser, kertas nyangkut dan bayangan di tepi. Kami jemput sore, besok pagi kembali."
+				},
+				{
+					"who": "Toko kelontong, meja kasir",
+					"story": "Satu dot matrix tua, struk pudar. Head cetak diganti, bunyinya halus lagi."
+				},
+				{
+					"who": "Rumah, meja belajar",
+					"story": "Satu inkjet, lampu berkedip bergantian. Waste ink direset, jemput di rumah."
+				}
+			]
+		},
+		"galeri": {
+			"title": "Bengkel kecil, meja rapi",
+			"lead": "Gerakkan kursor di bagian ini untuk melihat isi meja kami. Di layar sentuh, foto lewat sendiri.",
+			"cap1": "Mesin cetak kantor dibuka sampai jalur kertasnya terlihat",
+			"cap2": "Meja kerja dengan printer di rak atas, jenis yang paling sering kami terima",
+			"cap3": "Mesin cetak lawas di sudut bengkel, pengingat dari mana semua ini mulai",
+			"alt1": "Bagian dalam mesin cetak kantor yang terbuka",
+			"alt2": "Meja kerja dengan printer di rak atas",
+			"alt3": "Mesin cetak lawas dengan roller logam"
+		},
+		"ulasan": {
+			"title": "Kata mereka yang pulang bersama printernya",
+			"pick": "Pilih ulasan",
+			"items": [
+				{
+					"name": "Bu Ratna Wulandari",
+					"role": "Tata usaha SDN Sukun 2",
+					"job": "Pasang infus, 6 printer",
+					"q": "Enam printer ruang guru diinfus dalam sehari. Bulan berikutnya tidak ada satu pun yang minta dibelikan cartridge baru."
+				},
+				{
+					"name": "Pak Hendra Gunawan",
+					"role": "Notaris, Blimbing",
+					"job": "Ganti roller, laser",
+					"q": "Kertas nyangkut tiap lembar ketiga. Mereka ganti roller yang harganya Rp 75.000, bukan menyuruh beli baru. Roller lama dibungkus plastik dan diberikan ke saya."
+				},
+				{
+					"name": "Mas Dimas Saputra",
+					"role": "Freelancer desain, Lowokwaru",
+					"job": "Bersihkan head, inkjet",
+					"q": "Hasil cetak garis-garis. Dibersihkan satu jam, saya tunggu di warung sebelah. Harganya sama dengan yang tertulis di situs."
+				},
+				{
+					"name": "Bu Siti Rahayu",
+					"role": "Toko kelontong, Sukun",
+					"job": "Ganti head, dot matrix",
+					"q": "Printer struk kasir saya sudah tua, tapi Mbak Dewi bilang masih layak. Head diganti, struk jelas lagi dan tidak berisik."
+				}
+			]
+		},
+		"faq": {
+			"title": "Yang biasa ditanyakan sebelum datang",
+			"items": [
+				{
+					"q": "Berapa lama service selesai?",
+					"a": "Pembersihan, reset, dan infus biasanya selesai dalam hari yang sama. Ganti part butuh 1 sampai 3 hari kerja kalau partnya harus dipesan. Kami kabari lewat WhatsApp begitu siap."
+				},
+				{
+					"q": "Benarkah cek itu gratis?",
+					"a": "Gratis kalau Anda lanjut service di sini. Kalau tidak lanjut, biaya cek Rp 30.000 sampai Rp 40.000 menurut jenis printer."
+				},
+				{
+					"q": "Printer saya sudah tua, masih layak diservice?",
+					"a": "Kami jujur soal ini. Kalau biaya service mendekati harga printer baru yang setara, kami bilang dan Anda yang memutuskan. Dot matrix dan laser lama sering masih sangat layak."
+				},
+				{
+					"q": "Bayarnya bagaimana?",
+					"a": "Setelah selesai dan Anda lihat hasil uji cetak. Bisa tunai, transfer, atau QRIS. Pelanggan kontrak ditagih sebulan sekali."
+				},
+				{
+					"q": "Ada garansinya?",
+					"a": "Pembersihan 14 hari, reset dan infus 30 hari, part 60 hari. Masalah yang sama muncul lagi dalam masa itu, kami kerjakan ulang tanpa biaya jasa."
+				},
+				{
+					"q": "Bisa dijemput? Sampai mana?",
+					"a": "Bisa ke Klojen, Lowokwaru, Blimbing, Sukun, dan Kedungkandang. Biaya Rp 25.000, gratis untuk 3 printer ke atas."
+				}
+			]
+		},
+		"lokasi": {
+			"title": "Mampir ke meja kami",
+			"address": "Jl. Kawi No. 14, Klojen, Malang 65119",
+			"landmark": "Sebelah warung nasi, ada papan kuning dengan gambar printer.",
+			"hours": "Jam buka",
+			"days": [
+				{
+					"d": "Senin sampai Jumat",
+					"h": "08.00-17.30"
+				},
+				{
+					"d": "Sabtu",
+					"h": "08.00-15.00"
+				},
+				{
+					"d": "Minggu dan tanggal merah",
+					"h": "Tutup"
+				}
+			],
+			"phone": "Telepon",
+			"wa": "WhatsApp",
+			"area": "Area jemput",
+			"areaList": "Klojen, Lowokwaru, Blimbing, Sukun, Kedungkandang",
+			"book": "Pesan service",
+			"street1": "Jl. Kawi",
+			"street2": "Jl. Semeru",
+			"street3": "Jl. Bromo",
+			"pin": "Printer Waras",
+			"river": "Kali",
+			"walk": "Jalan kaki 6 menit dari alun-alun"
+		},
+		"footer": {
+			"about": "Bengkel printer keluarga di Klojen sejak 2011. Dulu toko stensil, sekarang lima meja teknisi.",
+			"social": "Instagram @printer.waras (contoh)",
+			"credit": "Template oleh SumberDev",
+			"rights": "Printer Waras, Malang"
+		},
+		"order": {
+			"title": "Pesan service",
+			"lead": "Isi data singkat. Kami konfirmasi lewat WhatsApp. Ini demo, tidak ada data yang terkirim.",
+			"summary": "Pesananmu",
+			"when": "Waktu datang atau jemput",
+			"submit": "Kirim pesanan",
+			"done": "Pesanan tercatat (demo). Kami hubungi lewat WhatsApp untuk konfirmasi.",
+			"units": "{n} printer",
+			"notesPh": "Mis. lampu berkedip sejak kemarin"
+		}
+	},
+	"auth": {
+		"back": "Kembali ke situs Printer Waras",
+		"demoNote": "Panel demo: tidak ada data yang dikirim ke server.",
+		"login": {
+			"hello": "Siap buka bengkel?",
+			"sub": "Masuk untuk melihat unit yang menunggu di meja.",
+			"submit": "Masuk",
+			"remember": "Ingat saya di perangkat ini",
+			"forgot": "Lupa kata sandi?",
+			"noAccount": "Staf baru?",
+			"register": "Daftar di sini",
+			"success": "Berhasil masuk. Selamat bekerja!"
+		},
+		"register": {
+			"hello": "Satu meja lagi untuk staf baru.",
+			"sub": "Pemilik bengkel akan menyetujui akun Anda.",
+			"submit": "Buat akun staf",
+			"hint": "Minimal 8 karakter.",
+			"agree": "Saya setuju mencatat unit dengan jujur dan lengkap.",
+			"have": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat, menunggu persetujuan pemilik."
+		},
+		"forgot": {
+			"hello": "Kata sandi terselip?",
+			"sub": "Tulis email Anda, kami kirim tautan untuk mengatur ulang.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Tautan sudah dikirim",
+			"sentText": "Kalau {email} terdaftar, tautan atur ulang sudah dalam perjalanan."
+		}
+	},
+	"dash": {
+		"title": "Beranda bengkel",
+		"strip": {
+			"inShop": "Unit di bengkel",
+			"ready": "Siap diambil",
+			"late": "Tagihan telat",
+			"low": "Stok menipis"
+		},
+		"agenda": "Agenda hari ini",
+		"now": "Sekarang",
+		"map": "Denah bengkel",
+		"mapHint": "Klik area untuk membuka halamannya",
+		"zones": {
+			"loket": "Loket",
+			"meja": "Meja servis",
+			"rak": "Rak part",
+			"kantor": "Kontrak",
+			"uji": "Uji cetak"
+		},
+		"zoneStat": {
+			"loket": "{n} menunggu",
+			"meja": "{n} dari 5 terisi",
+			"rak": "{n} menipis",
+			"kantor": "{n} kunjungan",
+			"uji": "{n} lembar"
+		},
+		"gauge": "Meja terisi",
+		"gaugeOf": "dari 5 meja",
+		"week": "Pendapatan 7 hari",
+		"weekUnit": "Rp ribu",
+		"layers": {
+			"jasa": "Jasa",
+			"tinta": "Tinta",
+			"part": "Part",
+			"kontrak": "Kontrak"
+		},
+		"methods": "Metode bayar",
+		"pay": {
+			"tunai": "Tunai",
+			"qris": "QRIS",
+			"transfer": "Transfer"
+		},
+		"sources": "Pelanggan dari mana",
+		"src": {
+			"langganan": "Langganan lama",
+			"kantor": "Kantor dan sekolah",
+			"peta": "Peta online",
+			"teman": "Cerita teman",
+			"lewat": "Lewat depan toko"
+		},
+		"days": {
+			"0": "Sen",
+			"1": "Sel",
+			"2": "Rab",
+			"3": "Kam",
+			"4": "Jum",
+			"5": "Sab",
+			"6": "Min"
+		},
+		"ag": {
+			"open": "Bengkel buka",
+			"pickupNotaris": "Jemput 2 laser di notaris",
+			"diagSekolah": "Diagnosa 3 inkjet sekolah",
+			"infus6": "Infus 6 printer SDN Sukun 2",
+			"janjiKlinik": "Klinik ambil dot matrix",
+			"partDatang": "Head cetak datang dari agen",
+			"ambilToko": "Toko buku ambil printer",
+			"kunjunganHotel": "Kunjungan rutin hotel",
+			"tutup": "Tutup dan rekap kas"
+		},
+		"agStatus": {
+			"done": "Selesai",
+			"now": "Berjalan",
+			"next": "Menunggu"
+		}
+	},
+	"um": {
+		"title": "Unit masuk",
+		"add": "Terima unit",
+		"edit": "Ubah unit",
+		"search": "Cari nomor, nama, model…",
+		"filterStatus": "Saring status",
+		"filterKind": "Saring jenis",
+		"allStatus": "Semua status",
+		"col": {
+			"id": "No. unit",
+			"customer": "Pelanggan",
+			"model": "Printer",
+			"complaint": "Keluhan",
+			"status": "Status",
+			"desk": "Meja",
+			"estimate": "Perkiraan",
+			"received": "Masuk"
+		},
+		"f": {
+			"customer": "Nama pelanggan",
+			"phone": "Nomor HP",
+			"kind": "Jenis printer",
+			"complaint": "Keluhan",
+			"accessories": "Kelengkapan",
+			"estimate": "Perkiraan biaya (Rp)",
+			"status": "Status",
+			"desk": "Meja"
+		},
+		"accHint": "Kabel daya, kabel USB, tray, cartridge",
+		"strip": {
+			"status": "Status unit",
+			"busy": "Jam sibuk (unit masuk)",
+			"complaints": "Keluhan terbanyak",
+			"old": "Menginap lebih dari 5 hari"
+		},
+		"age": "{n} hari",
+		"today": "Hari ini"
+	},
+	"ri": {
+		"title": "Reset dan infus",
+		"add": "Catat pekerjaan",
+		"edit": "Ubah pekerjaan",
+		"search": "Cari nomor, unit, teknisi…",
+		"filterType": "Saring jenis jasa",
+		"allTypes": "Semua jasa",
+		"col": {
+			"id": "No. kerja",
+			"type": "Jasa",
+			"unit": "Unit",
+			"tech": "Teknisi",
+			"ink": "Tinta terpakai (ml)",
+			"price": "Biaya",
+			"status": "Status"
+		},
+		"types": {
+			"resetWaste": "Reset waste ink",
+			"infus": "Pasang infus",
+			"gantiHead": "Ganti head",
+			"bersihHead": "Bersihkan head"
+		},
+		"jstatus": {
+			"antre": "Antre",
+			"dikerjakan": "Dikerjakan",
+			"selesai": "Selesai"
+		},
+		"f": {
+			"type": "Jenis jasa",
+			"unit": "Nomor unit",
+			"tech": "Teknisi",
+			"price": "Biaya (Rp)",
+			"status": "Status"
+		},
+		"strip": {
+			"byType": "Pekerjaan per jenis",
+			"ink": "Tinta terpakai (ml)",
+			"pad": "Rata-rata waste ink per unit",
+			"padVal": "68% penuh",
+			"done": "Selesai minggu ini"
+		},
+		"colors": {
+			"K": "Hitam",
+			"C": "Cyan",
+			"M": "Magenta",
+			"Y": "Kuning"
+		}
+	},
+	"kk": {
+		"title": "Kontrak kantor",
+		"add": "Tambah kontrak",
+		"edit": "Ubah kontrak",
+		"search": "Cari nama, kontak…",
+		"filterStatus": "Saring tagihan",
+		"allStatus": "Semua tagihan",
+		"col": {
+			"name": "Pelanggan",
+			"type": "Jenis",
+			"printers": "Printer",
+			"visits": "Kunjungan",
+			"next": "Kunjungan berikut",
+			"monthly": "Tagihan bulanan",
+			"status": "Tagihan"
+		},
+		"org": {
+			"kantor": "Kantor",
+			"sekolah": "Sekolah",
+			"klinik": "Klinik",
+			"toko": "Toko"
+		},
+		"bill": {
+			"lunas": "Lunas",
+			"tertagih": "Ditagih",
+			"terlambat": "Terlambat"
+		},
+		"f": {
+			"name": "Nama pelanggan",
+			"type": "Jenis",
+			"contact": "Nama kontak",
+			"phone": "Nomor HP",
+			"printers": "Jumlah printer",
+			"visits": "Kunjungan per bulan",
+			"monthly": "Tagihan bulanan (Rp)",
+			"status": "Status tagihan"
+		},
+		"strip": {
+			"mrr": "Tagihan bulanan total",
+			"status": "Status tagihan",
+			"week": "Kunjungan 4 minggu ke depan",
+			"toner": "Toner perlu diisi"
+		},
+		"visitsN": "{n} kali per bulan",
+		"weekN": "Minggu {n}"
+	},
+	"st": {
+		"title": "Stok tinta dan part",
+		"add": "Tambah barang",
+		"edit": "Ubah barang",
+		"search": "Cari nama barang…",
+		"filterCat": "Saring kategori",
+		"allCats": "Semua kategori",
+		"col": {
+			"name": "Barang",
+			"cat": "Kategori",
+			"stock": "Stok",
+			"min": "Minimum",
+			"price": "Harga",
+			"state": "Kondisi"
+		},
+		"cat": {
+			"tinta": "Tinta botol",
+			"toner": "Toner refill",
+			"part": "Part",
+			"cartridge": "Cartridge"
+		},
+		"state": {
+			"ok": "Aman",
+			"low": "Menipis",
+			"out": "Habis"
+		},
+		"f": {
+			"name": "Nama barang",
+			"cat": "Kategori",
+			"stock": "Stok",
+			"min": "Stok minimum",
+			"price": "Harga (Rp)"
+		},
+		"strip": {
+			"inkLevel": "Stok tinta per warna",
+			"value": "Nilai stok per kategori",
+			"low": "Perlu dipesan",
+			"lowCount": "{n} barang di bawah minimum"
+		}
+	}
+}
